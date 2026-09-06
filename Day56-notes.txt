@@ -1,0 +1,38 @@
+Kubernetes Day-56 ( 06-09-2026 10:06 AM IST )
+-----------------------------------------------------------
+
+Core Concept PV, PVC , Volume Plugin (CSI Drivers) .
+
+Demo - Pratical
+
+Persistent Volume Access Modes 
+
+
+PV & PVC ---> AccessModes --> Permissions ---> Storage or Volume Plugin storage
+
+
+AccessModes:
+-------------------
+1. ReadWriteOnce - When you need to provide the Read and Write Permissions for the Pods running on Single node. This accessmode is not suitable for PODS running on multiple nodes. HostPath is suitable for ReadWriteOnce
+
+2. ReadWriteMany -  We need to enable if there is requirement to use storage by multiple pods running on different nodes in the cluster ( NFS )
+
+3. ReadOnlyMany - In order to provide read-only access to PODS running on multiple nodes across the cluster, where write access should be blocked.
+
+4. ReadWriteOncePod (>=V1.22): In certain condition  we need to provide the Read and Write to single POD running on single node ( not all the PODS running on single node )
+
+
+HostPath Storage to create PV and PVC 
+---------------------------------------
+
+Create PV  
+Create PVC
+Single POD
+Deployment
+
+ReadWriteMany: NFS storage ---> NFS server ---> shared volume ---> PV & PVC
+
+
+Cron and cronjobs + Daemonset + statefull set + Taint & Tolerations
+
+
